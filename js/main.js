@@ -128,6 +128,51 @@
     updateParallax();
   }
 
+  /* ---------- Referenzen aufklappen ---------- */
+  var refsToggle = document.getElementById('refs-toggle');
+  var refsPanel = document.getElementById('refs-panel');
+
+  if (refsToggle && refsPanel) {
+    var refsLabel = refsToggle.querySelector('[data-refs-label]');
+    var refsCount = refsToggle.querySelector('[data-refs-count]');
+    if (refsCount) {
+      refsCount.textContent = String(refsPanel.querySelectorAll('img').length);
+    }
+
+    function setRefsOpen(open) {
+      refsPanel.classList.toggle('is-open', open);
+      refsToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) refsPanel.removeAttribute('inert');
+      else refsPanel.setAttribute('inert', '');
+      if (refsLabel) refsLabel.textContent = open ? 'Referenzen einklappen' : 'Alle Referenzen ansehen';
+    }
+
+    refsToggle.addEventListener('click', function () {
+      setRefsOpen(!refsPanel.classList.contains('is-open'));
+    });
+
+    refsPanel.querySelectorAll('[data-refs-close]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        setRefsOpen(false);
+        document.getElementById('projekte').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+      });
+    });
+
+    /* Links wie „Referenzen ansehen“ öffnen den Bereich direkt */
+    document.querySelectorAll('[data-refs-open]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        setRefsOpen(true);
+        var target = document.getElementById('projekte');
+        if (target) target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+        if (history.replaceState) history.replaceState(null, '', '#projekte');
+      });
+    });
+
+    if (location.hash === '#projekte') setRefsOpen(true);
+    window.addEventListener('hashchange', function () { if (location.hash === '#projekte') setRefsOpen(true); });
+  }
+
   /* ---------- Galerie-Großansicht ---------- */
   var lightbox = document.getElementById('lightbox');
   var galleryImgs = Array.prototype.slice.call(

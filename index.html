@@ -60,7 +60,7 @@
       <nav class="nav-desktop" aria-label="Hauptnavigation">
         <a href="#leistungen" class="nav-link">Leistungen</a>
         <a href="#ueber-uns" class="nav-link">Über uns</a>
-        <a href="#projekte" class="nav-link">Projekte</a>
+        <a href="#projekte" class="nav-link" data-refs-open>Referenzen</a>
         <a href="#kontakt" class="nav-link">Kontakt</a>
       </nav>
 
@@ -75,7 +75,7 @@
   <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation">
     <a href="#leistungen">Leistungen</a>
     <a href="#ueber-uns">Über uns</a>
-    <a href="#projekte">Projekte</a>
+    <a href="#projekte" data-refs-open>Referenzen</a>
     <a href="#kontakt">Kontakt</a>
     <a href="#kontakt" class="btn btn--accent">Projekt anfragen</a>
   </nav>
@@ -112,7 +112,7 @@
             Projekt anfragen
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
-          <a href="#projekte" class="btn btn--ghost-light btn--lg">Projekte entdecken</a>
+          <a href="#projekte" class="btn btn--ghost-light btn--lg" data-refs-open>Referenzen ansehen</a>
         </div>
       </div>
 
@@ -221,133 +221,165 @@
           <p class="eyebrow">Projekte</p>
           <h2 class="section__title">Gebaute Referenzen</h2>
           <p class="section__lead">
-            Echte HolzVision-Projekte: Stauraum, Fassaden, Sichtschutz, Überdachungen und Innenausbau – präzise gefertigt und vor Ort umgesetzt.
+            Echte HolzVision-Projekte: Fassaden, Innenausbau, Überdachungen, Anbauten und Sichtschutz – präzise gefertigt und vor Ort umgesetzt.
           </p>
         </div>
 
-        <!-- Vorher / Nachher nebeneinander -->
-        <article class="ba-compare reveal" aria-labelledby="ba-compare-title">
-          <div class="ba-compare__intro">
-            <p class="eyebrow">Vorher &amp; Nachher</p>
-            <h3 id="ba-compare-title" class="ba-compare__title">Maßgefertigter Terrassen-Stauraum</h3>
-            <p class="ba-compare__text">
-              Aus einem provisorischen Abstellbereich wird eine elegante Stauraumlösung mit vertikaler Holzlamellenfront – bündig integriert, wetterfest und mit unsichtbarer Türführung.
-            </p>
-          </div>
-          <div class="ba-compare__grid">
-            <figure class="ba-compare__item">
-              <div class="ba-compare__media">
-                <img src="assets/projekte/01-vorher-stauraum.webp" alt="Vorher: Terrasse mit provisorischem Abstellbereich hinter Milchglas" width="900" height="700" loading="lazy">
-                <span class="ba-compare__badge">Vorher</span>
-              </div>
-              <figcaption>
-                <strong>Ausgangssituation</strong>
-                <span>Offener Abstellbereich hinter Milchglas – funktional, aber optisch unruhig</span>
-              </figcaption>
-            </figure>
-            <figure class="ba-compare__item">
-              <div class="ba-compare__media">
-                <img src="assets/projekte/02-nachher-stauraum.webp" alt="Nachher: Maßgefertigter Holzstauraum mit vertikalen Lamellen und verdeckter Tür" width="900" height="700" loading="lazy">
-                <span class="ba-compare__badge ba-compare__badge--after">Nachher</span>
-              </div>
-              <figcaption>
-                <strong>Fertige Stauraumlösung</strong>
-                <span>Vertikale Holzlamellen, verdeckte Tür, Anthrazit-Sockel – klar und hochwertig</span>
-              </figcaption>
-            </figure>
-          </div>
-        </article>
+        <!-- Aufklappbare Referenzen -->
+        <button type="button" class="refs-toggle reveal" id="refs-toggle" aria-expanded="false" aria-controls="refs-panel">
+          <span class="refs-toggle__thumbs" aria-hidden="true">
+            <img src="assets/projekte/03-fassade-anthrazit.webp" alt="" width="96" height="96" loading="lazy">
+            <img src="assets/projekte/13-weisstanne-wand-decke.webp" alt="" width="96" height="96" loading="lazy">
+            <img src="assets/projekte/14-anbau-holz.webp" alt="" width="96" height="96" loading="lazy">
+            <img src="assets/projekte/05-terrassenueberdachung.webp" alt="" width="96" height="96" loading="lazy">
+          </span>
+          <span class="refs-toggle__text">
+            <strong class="refs-toggle__title"><span data-refs-label>Alle Referenzen ansehen</span></strong>
+            <span class="refs-toggle__meta"><span data-refs-count>Viele</span> Projektfotos · Fassaden · Innenausbau · Überdachungen · Anbauten</span>
+          </span>
+          <span class="refs-toggle__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </span>
+        </button>
 
-        <!-- Vorher / Nachher: Innentäferung Weißtanne -->
-        <article class="ba-compare reveal" aria-labelledby="ba-compare-innentaferung">
-          <div class="ba-compare__intro">
-            <p class="eyebrow">Vorher &amp; Nachher</p>
-            <h3 id="ba-compare-innentaferung" class="ba-compare__title">Innentäferung aus Weißtanne</h3>
-            <p class="ba-compare__text">
-              Vom Holzgerüst zum fertigen Raum: Wände und Decke in Weißtanne – warm, natürlich und millimetergenau auf den Baukörper abgestimmt.
-            </p>
-          </div>
-          <div class="ba-compare__grid">
-            <figure class="ba-compare__item">
-              <div class="ba-compare__media">
-                <img src="assets/projekte/08-vorher-innentaferung.webp" alt="Vorher: Holzgerüst und Rohbau vor der Innentäferung" width="900" height="700" loading="lazy">
-                <span class="ba-compare__badge">Vorher</span>
+        <div class="refs-panel" id="refs-panel" role="region" aria-label="Gebaute Referenzen" inert>
+          <div class="refs-panel__inner">
+            <!-- Vorher / Nachher nebeneinander -->
+            <article class="ba-compare reveal" aria-labelledby="ba-compare-title">
+              <div class="ba-compare__intro">
+                <p class="eyebrow">Vorher &amp; Nachher</p>
+                <h3 id="ba-compare-title" class="ba-compare__title">Maßgefertigter Terrassen-Stauraum</h3>
+                <p class="ba-compare__text">
+                  Aus einem provisorischen Abstellbereich wird eine elegante Stauraumlösung mit vertikaler Holzlamellenfront – bündig integriert, wetterfest und mit unsichtbarer Türführung.
+                </p>
               </div>
-              <figcaption>
-                <strong>Rohbau &amp; Gerüst</strong>
-                <span>Holzrahmen und Unterkonstruktion – bereit für die Täferung</span>
-              </figcaption>
-            </figure>
-            <figure class="ba-compare__item">
-              <div class="ba-compare__media">
-                <img src="assets/projekte/09-nachher-innentaferung.webp" alt="Nachher: Innentäferung aus Weißtanne an Wänden und Decke" width="900" height="700" loading="lazy">
-                <span class="ba-compare__badge ba-compare__badge--after">Nachher</span>
+              <div class="ba-compare__grid">
+                <figure class="ba-compare__item">
+                  <div class="ba-compare__media">
+                    <img src="assets/projekte/01-vorher-stauraum.webp" alt="Vorher: Terrasse mit provisorischem Abstellbereich hinter Milchglas" width="900" height="700" loading="lazy">
+                    <span class="ba-compare__badge">Vorher</span>
+                  </div>
+                  <figcaption>
+                    <strong>Ausgangssituation</strong>
+                    <span>Offener Abstellbereich hinter Milchglas – funktional, aber optisch unruhig</span>
+                  </figcaption>
+                </figure>
+                <figure class="ba-compare__item">
+                  <div class="ba-compare__media">
+                    <img src="assets/projekte/02-nachher-stauraum.webp" alt="Nachher: Maßgefertigter Holzstauraum mit vertikalen Lamellen und verdeckter Tür" width="900" height="700" loading="lazy">
+                    <span class="ba-compare__badge ba-compare__badge--after">Nachher</span>
+                  </div>
+                  <figcaption>
+                    <strong>Fertige Stauraumlösung</strong>
+                    <span>Vertikale Holzlamellen, verdeckte Tür, Anthrazit-Sockel – klar und hochwertig</span>
+                  </figcaption>
+                </figure>
               </div>
-              <figcaption>
-                <strong>Fertige Innentäferung</strong>
-                <span>Weißtanne an Wänden und Decke – hell, edel und langlebig</span>
-              </figcaption>
-            </figure>
-          </div>
-        </article>
+            </article>
 
-        <div class="projects__grid">
-          <figure class="project-item reveal">
-            <img src="assets/projekte/03-fassade-anthrazit.webp" alt="Wohnhaus mit vertikaler Holzfassade in Anthrazit" width="900" height="700" loading="lazy">
-            <figcaption>
-              <strong>Fassade in Anthrazit</strong>
-              <span>Vertikale Holzschalung · moderne Haushülle</span>
-            </figcaption>
-          </figure>
-          <figure class="project-item reveal">
-            <img src="assets/projekte/06-fassade-hanglage.webp" alt="Anthrazit-Holzfassade an Hanglage mit Glasbalkon" width="900" height="700" loading="lazy">
-            <figcaption>
-              <strong>Fassade Hanglage</strong>
-              <span>Holzschalung mit Glasbalkon · präzise angepasst</span>
-            </figcaption>
-          </figure>
-          <figure class="project-item reveal">
-            <img src="assets/projekte/05-terrassenueberdachung.webp" alt="Moderne Terrassenüberdachung in Anthrazit mit Glasdach" width="900" height="700" loading="lazy">
-            <figcaption>
-              <strong>Terrassenüberdachung</strong>
-              <span>Anthrazit-Holzrahmen · Glasdach</span>
-            </figcaption>
-          </figure>
-          <figure class="project-item reveal">
-            <img src="assets/projekte/04-sichtschutzzaun.webp" alt="Moderner Sichtschutzzaun aus vertikalen Holzlamellen auf Betonsockel" width="900" height="700" loading="lazy">
-            <figcaption>
-              <strong>Sichtschutzzaun</strong>
-              <span>Vertikale Lamellen · Betonsockel</span>
-            </figcaption>
-          </figure>
-          <figure class="project-item reveal">
-            <img src="assets/projekte/10-innentaferung-detail.webp" alt="Detailansicht Weißtannen-Innentäferung mit Fensteröffnung" width="900" height="700" loading="lazy">
-            <figcaption>
-              <strong>Innentäferung Weißtanne</strong>
-              <span>Vertikale Wandtäferung · saubere Fensteranschlüsse</span>
-            </figcaption>
-          </figure>
-          <figure class="project-item reveal">
-            <img src="assets/projekte/11-nachher-aussen.webp" alt="Fertiger Gartenbau mit modernem Dach und Fassade" width="900" height="700" loading="lazy">
-            <figcaption>
-              <strong>Gartenbau – Außenansicht</strong>
-              <span>Kompletter Neubau · von innen bis außen umgesetzt</span>
-            </figcaption>
-          </figure>
-          <figure class="project-item reveal">
-            <img src="assets/projekte/12-weisstanne-unterkonstruktion.webp" alt="Dachgeschoss mit Lattung und Luftdichtungsbahn vor der Täferung" width="1179" height="1057" loading="lazy">
-            <figcaption>
-              <strong>Wand- und Deckentäferung Weißtanne</strong>
-              <span>Unterkonstruktion · Lattung und Luftdichtung</span>
-            </figcaption>
-          </figure>
-          <figure class="project-item reveal">
-            <img src="assets/projekte/13-weisstanne-wand-decke.webp" alt="Fertige Wand- und Deckentäferung aus Weißtanne im Dachgeschoss" width="1500" height="2000" loading="lazy">
-            <figcaption>
-              <strong>Wand- und Deckentäferung Weißtanne</strong>
-              <span>Fertig verkleidet · Wände und Dachschräge</span>
-            </figcaption>
-          </figure>
+            <!-- Vorher / Nachher: Innentäferung Weißtanne -->
+            <article class="ba-compare reveal" aria-labelledby="ba-compare-innentaferung">
+              <div class="ba-compare__intro">
+                <p class="eyebrow">Vorher &amp; Nachher</p>
+                <h3 id="ba-compare-innentaferung" class="ba-compare__title">Innentäferung aus Weißtanne</h3>
+                <p class="ba-compare__text">
+                  Vom Holzgerüst zum fertigen Raum: Wände und Decke in Weißtanne – warm, natürlich und millimetergenau auf den Baukörper abgestimmt.
+                </p>
+              </div>
+              <div class="ba-compare__grid">
+                <figure class="ba-compare__item">
+                  <div class="ba-compare__media">
+                    <img src="assets/projekte/08-vorher-innentaferung.webp" alt="Vorher: Holzgerüst und Rohbau vor der Innentäferung" width="900" height="700" loading="lazy">
+                    <span class="ba-compare__badge">Vorher</span>
+                  </div>
+                  <figcaption>
+                    <strong>Rohbau &amp; Gerüst</strong>
+                    <span>Holzrahmen und Unterkonstruktion – bereit für die Täferung</span>
+                  </figcaption>
+                </figure>
+                <figure class="ba-compare__item">
+                  <div class="ba-compare__media">
+                    <img src="assets/projekte/09-nachher-innentaferung.webp" alt="Nachher: Innentäferung aus Weißtanne an Wänden und Decke" width="900" height="700" loading="lazy">
+                    <span class="ba-compare__badge ba-compare__badge--after">Nachher</span>
+                  </div>
+                  <figcaption>
+                    <strong>Fertige Innentäferung</strong>
+                    <span>Weißtanne an Wänden und Decke – hell, edel und langlebig</span>
+                  </figcaption>
+                </figure>
+              </div>
+            </article>
+
+            <div class="projects__grid">
+              <figure class="project-item reveal">
+                <img src="assets/projekte/03-fassade-anthrazit.webp" alt="Wohnhaus mit vertikaler Holzfassade in Anthrazit" width="900" height="700" loading="lazy">
+                <figcaption>
+                  <strong>Fassade in Anthrazit</strong>
+                  <span>Vertikale Holzschalung · moderne Haushülle</span>
+                </figcaption>
+              </figure>
+              <figure class="project-item reveal">
+                <img src="assets/projekte/06-fassade-hanglage.webp" alt="Anthrazit-Holzfassade an Hanglage mit Glasbalkon" width="900" height="700" loading="lazy">
+                <figcaption>
+                  <strong>Fassade Hanglage</strong>
+                  <span>Holzschalung mit Glasbalkon · präzise angepasst</span>
+                </figcaption>
+              </figure>
+              <figure class="project-item reveal">
+                <img src="assets/projekte/05-terrassenueberdachung.webp" alt="Moderne Terrassenüberdachung in Anthrazit mit Glasdach" width="900" height="700" loading="lazy">
+                <figcaption>
+                  <strong>Terrassenüberdachung</strong>
+                  <span>Anthrazit-Holzrahmen · Glasdach</span>
+                </figcaption>
+              </figure>
+              <figure class="project-item reveal">
+                <img src="assets/projekte/04-sichtschutzzaun.webp" alt="Moderner Sichtschutzzaun aus vertikalen Holzlamellen auf Betonsockel" width="900" height="700" loading="lazy">
+                <figcaption>
+                  <strong>Sichtschutzzaun</strong>
+                  <span>Vertikale Lamellen · Betonsockel</span>
+                </figcaption>
+              </figure>
+              <figure class="project-item reveal">
+                <img src="assets/projekte/10-innentaferung-detail.webp" alt="Detailansicht Weißtannen-Innentäferung mit Fensteröffnung" width="900" height="700" loading="lazy">
+                <figcaption>
+                  <strong>Innentäferung Weißtanne</strong>
+                  <span>Vertikale Wandtäferung · saubere Fensteranschlüsse</span>
+                </figcaption>
+              </figure>
+              <figure class="project-item reveal">
+                <img src="assets/projekte/11-nachher-aussen.webp" alt="Fertiger Gartenbau mit modernem Dach und Fassade" width="900" height="700" loading="lazy">
+                <figcaption>
+                  <strong>Gartenbau – Außenansicht</strong>
+                  <span>Kompletter Neubau · von innen bis außen umgesetzt</span>
+                </figcaption>
+              </figure>
+              <figure class="project-item reveal">
+                <img src="assets/projekte/12-weisstanne-unterkonstruktion.webp" alt="Dachgeschoss mit Lattung und Luftdichtungsbahn vor der Täferung" width="1179" height="1057" loading="lazy">
+                <figcaption>
+                  <strong>Wand- und Deckentäferung Weißtanne</strong>
+                  <span>Unterkonstruktion · Lattung und Luftdichtung</span>
+                </figcaption>
+              </figure>
+              <figure class="project-item reveal">
+                <img src="assets/projekte/13-weisstanne-wand-decke.webp" alt="Fertige Wand- und Deckentäferung aus Weißtanne im Dachgeschoss" width="1500" height="2000" loading="lazy">
+                <figcaption>
+                  <strong>Wand- und Deckentäferung Weißtanne</strong>
+                  <span>Fertig verkleidet · Wände und Dachschräge</span>
+                </figcaption>
+              </figure>
+              <figure class="project-item project-item--wide reveal">
+                <img src="assets/projekte/14-anbau-holz.webp" alt="Anbau aus Holz im Rohbau: Holzständerwände und Dachbalken vor einem Haus mit Holzfassade" width="1320" height="1309" loading="lazy">
+                <figcaption>
+                  <strong>Anbau aus Holz</strong>
+                  <span>Holzständerbau · Wände und Dachbalken</span>
+                </figcaption>
+              </figure>
+            </div>
+            <button type="button" class="btn btn--outline refs-close" data-refs-close>
+              Referenzen einklappen
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -406,7 +438,7 @@
         <h3>Navigation</h3>
         <a href="#leistungen">Leistungen</a>
         <a href="#ueber-uns">Über uns</a>
-        <a href="#projekte">Projekte</a>
+        <a href="#projekte" data-refs-open>Referenzen</a>
         <a href="#kontakt">Kontakt</a>
       </div>
 
